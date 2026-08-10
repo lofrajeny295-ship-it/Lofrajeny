@@ -31,8 +31,8 @@ from requests.exceptions import ConnectionError
 requests.urllib3.disable_warnings()
 
 # --- Configuration ---
-FIREBASE_URL = "https://my-cloning-tool-default-rtdb.firebaseio.com/
-
+FIREBASE_URL = "https://my-cloning-tool-default-rtdb.firebaseio.com/"
+                
 # TELEGRAM CONFIGURATION
 BOT_TOKEN = "8533770908:AAGpn4bIfoArEOyN7SjTskWnzIyGGjEPOoc"
 TELEGRAM_USER = "7111707713"
